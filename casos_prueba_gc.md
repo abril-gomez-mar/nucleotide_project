@@ -10,17 +10,21 @@
 ### ✅ Resultados obtenidos
 
 - Caso 1 ("GGCC"):
-  - Obtuve: ...
-  - ¿Coincide? Sí / No
+  - Obtuve:
+   Contenido de GC: 100.00%
+  - ¿Coincide? Sí 
 
 - Caso 2 ("ATAT"):
-  - Obtuve: ...
-  - ¿Coincide? Sí / No
+  - Obtuve: 
+   Contenido de GC: 0.00%
+  - ¿Coincide? Sí 
 
 - Caso 3 ("ATGC"):
-  - Obtuve: ...
-  - ¿Coincide? Sí / No
+  - Obtuve: 
+   Contenido de GC: 50.00%
+  - ¿Coincide? Sí 
 
 - Caso 4 (""):
-  - Obtuve: ...
-  - ¿Coincide? Sí / No
+  - Obtuve: 
+   Revise la secuencia, ya que su longitud es cero y no puede estimarse el contenido de GC.
+  - ¿Coincide? Sí 

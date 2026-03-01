@@ -21,12 +21,21 @@ for char in dna_sequence:
         print(f"Precaución. Hay un carácter inválido: {char}")
 ```
 
-📓 Registro en ai_log.md
-Registra solo interacciones relevantes.
-
-Ejemplo:
+<br>
 
 ## Interacción GC-1
 Modo: ASK
-Pregunta: ¿Cómo formateo un float a 2 decimales en una f-string?
-Aprendí: Se usa {variable:.2f}
+Pregunta: ¿Qué ocurre si la longitud de la cadena es 0?
+Aprendí: El programa mostraría un error o "None", puesto que se intentaría tomar el 0 como divisor. Una forma de solucionar este problema es usar if para que el contenido de GC solo se calcule si la longitud de la cadena es mayor que 0. También puede emplearse un else, que solo se ejecutaría si la longitud fuera nula, para advertirle al usuario que revise la cadena que introdujo. Esta fue la solución que se implementó:
+
+```python
+if length > 0:
+ gc_content = (count_g + count_c) / length * 100
+
+ # Output. Solo se muestra el resultado si se cumplió esta condición: longitud > 0.
+ print(f'Contenido de GC: {gc_content:.2f}%')
+
+else:
+ print(f'Revise la secuencia, ya que su longitud es cero y no puede estimarse el contenido de GC.')
+```
+

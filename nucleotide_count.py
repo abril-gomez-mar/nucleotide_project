@@ -21,7 +21,7 @@ print(f'A = {count_a}')
 print(f'G = {count_g}')
 print(f'C = {count_c}')
 print(f'T = {count_t}')
-print(f"Longitud de la cadena:", length)
+print(f"Longitud de la cadena:{length}")
 
 # Validación para comprobar que no hay caracteres inapropiados en dna_sequence. 
 caracteres_validos = ['A', 'T', 'G', 'C']
