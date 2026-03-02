@@ -11,20 +11,20 @@
 
 - Caso 1 ("GGCC"):
   - Obtuve:
-   Contenido de GC: 100.00%
+   - Contenido de GC: 100.00%
   - ¿Coincide? Sí 
 
 - Caso 2 ("ATAT"):
   - Obtuve: 
-   Contenido de GC: 0.00%
+   - Contenido de GC: 0.00%
   - ¿Coincide? Sí 
 
 - Caso 3 ("ATGC"):
   - Obtuve: 
-   Contenido de GC: 50.00%
+   - Contenido de GC: 50.00%
   - ¿Coincide? Sí 
 
 - Caso 4 (""):
   - Obtuve: 
-   Revise la secuencia, ya que su longitud es cero y no puede estimarse el contenido de GC.
+   - Revise la secuencia, ya que su longitud es cero y no puede estimarse el contenido de GC.
   - ¿Coincide? Sí 

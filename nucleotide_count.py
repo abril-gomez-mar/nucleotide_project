@@ -1,8 +1,7 @@
 # Hardcoded sequence.
 dna_sequence = " atg cga tta "
 
-# Limpieza. Suprime los espacios en blanco y convierte a mayúsculas.
-dna_sequence = dna_sequence.strip()
+# Limpieza. Suprime todos los espacios en blanco y convierte a mayúsculas.
 dna_sequence = dna_sequence.replace(" ", "")
 dna_sequence = dna_sequence.upper()
 

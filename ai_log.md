@@ -5,8 +5,8 @@ Aprendí: Para calcular la longitud de la cadena, puedo usar el método len(), q
 
 ## Interacción 2
 Modo: ASK
-Pregunta: ¿Cómo puedo quitar los espacios en blanco dentro de la cadena?
-Aprendí: Puedo usar el método .replace() para prescindir de los espacios en blanco. Como primer parámetro, colocaré " "; el otro parámetro será "". 
+Pregunta: ¿Cómo puedo quitar los espacios en blanco dentro de la cadena? 
+Aprendí: Puedo usar el método .replace() para prescindir de los espacios en blanco. Como primer parámetro, colocaré " "; el otro parámetro será "". Dado que esta solución removerá cualquier espacio en blanco, puedo usarla en vez de primero emplear la función .strip(), que solo eliminaba los espacios al comienzo y al final del string.
 
 ## Interacción 3
 Modo: ASK

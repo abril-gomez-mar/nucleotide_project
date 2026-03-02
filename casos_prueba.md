@@ -11,36 +11,36 @@
 
 - Caso 1 ("ATGC"):
  - Obtuve: 
-  A = 1
-  G = 1
-  C = 1
-  T = 1
-  Longitud de la cadena: 4
+  - A = 1
+  - G = 1
+  - C = 1
+  - T = 1
+  - Longitud de la cadena: 4
  - ¿Coincide? Sí
 
 - Caso 2 ("aaaa"):
  - Obtuve: 
-  A = 4
-  G = 0
-  C = 0
-  T = 0
-  Longitud de la cadena: 4
+  - A = 4
+  - G = 0
+  - C = 0
+  - T = 0
+  - Longitud de la cadena: 4
  - ¿Coincide? Sí 
 
 - Caso 3 (" at gc "):
   - Obtuve:
-   A = 1
-   G = 1
-   C = 1
-   T = 1
-Longitud de la cadena: 4
+   - A = 1
+   - G = 1
+   - C = 1
+   - T = 1
+   - Longitud de la cadena: 4
   - ¿Coincide? Sí 
 
 - Caso 4 (""):
   - Obtuve:
-   A = 0
-   G = 0
-   C = 0
-   T = 0
-   Longitud de la cadena: 0
+   - A = 0
+   - G = 0
+   - C = 0
+   - T = 0
+   - Longitud de la cadena: 0
   - ¿Coincide? Sí 
